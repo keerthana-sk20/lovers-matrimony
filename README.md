@@ -61,6 +61,10 @@ mvn test
 
 To republish the website after frontend changes, run `npm run build:pages`, then publish the contents of `dist` to the `gh-pages` branch. The frontend source and backend remain in `main`.
 
+## Deploy the demo on Render
+
+The root `render.yaml` defines a free Render static site for the demo. Connect this GitHub repository from the [Render Blueprint dashboard](https://dashboard.render.com/blueprints/new), select `main`, review the service, and click **Deploy Blueprint**. Render will show the new `onrender.com` URL after deployment. This deploys the frontend demo only; the API still needs a separately hosted service and MongoDB-compatible database before real accounts can work.
+
 ## API overview
 
 - `POST /api/auth/register`, `GET /api/auth/verify`, `POST /api/auth/resend-verification`
